@@ -137,6 +137,8 @@ body, html{
   margin: 0;
   padding: 0;
     /* height: 100vh; */
+  transform: scale(1.05);
+  transform-origin: left center;
     overflow-x: hidden;
     background-color: #000000;
 }
